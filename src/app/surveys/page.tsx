@@ -9,7 +9,11 @@ export async function generateMetadata(): Promise<Metadata> {
   return { title: t("service.surveys.title") };
 }
 
-export default async function SurveysPage({ searchParams }: { searchParams: Promise<AccountRouteSearchParams> }) {
+export default async function SurveysPage({
+  searchParams,
+}: {
+  searchParams: Promise<AccountRouteSearchParams>;
+}) {
   const params = await searchParams;
   const state = await loadVerifiedAccountState(params);
   return state ? <EarningServicePage kind="surveys" accountState={state} /> : null;
