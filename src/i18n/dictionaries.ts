@@ -518,6 +518,10 @@ const en = {
     "An account with this email already exists. Try signing in instead.",
   "error.referralInvalid":
     "This referral code could not be accepted. Check it or leave it empty.",
+
+  // ---- Legal pages / footer ----
+  "legal.privacyLink": "Privacy Policy",
+  "legal.termsLink": "Terms of Service",
 } as const;
 
 export type TranslationKey = keyof typeof en;
@@ -1034,6 +1038,10 @@ const fr: Record<TranslationKey, string> = {
     "Un compte existe deja avec cet e-mail. Essayez de vous connecter.",
   "error.referralInvalid":
     "Ce code de parrainage n'a pas pu etre accepte. Verifiez-le ou laissez le champ vide.",
+
+  // ---- Pages legales / pied de page ----
+  "legal.privacyLink": "Politique de confidentialite",
+  "legal.termsLink": "Conditions d'utilisation",
 };
 
 export const DICTIONARIES: Record<Locale, Record<TranslationKey, string>> = {

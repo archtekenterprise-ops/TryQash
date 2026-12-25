@@ -2,6 +2,7 @@
 
 import type { ReactNode } from "react";
 import { AppShell } from "@/components/layout/app-shell";
+import { LegalLinks } from "@/components/legal/legal-links";
 import { Container } from "@/components/layout/container";
 import { PageHeader } from "@/components/layout/page-header";
 import { TopBar } from "@/components/layout/top-bar";
@@ -353,6 +354,10 @@ export default function HomePage() {
           </Section>
 
           <p className="text-xs text-subtle">{t("preview.endNote")}</p>
+
+          <footer className="mt-10 border-t border-surface pt-4">
+            <LegalLinks />
+          </footer>
         </div>
       </Container>
     </AppShell>

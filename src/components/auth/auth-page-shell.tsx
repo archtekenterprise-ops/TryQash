@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import type { ReactNode } from "react";
+import { LegalLinks } from "@/components/legal/legal-links";
 import { LanguageSwitcher } from "@/components/layout/language-switcher";
 import { Card } from "@/components/ui/card";
 
@@ -64,6 +65,10 @@ export function AuthPageShell({
           ) : null}
         </div>
       </main>
+
+      <footer className="pb-6">
+        <LegalLinks />
+      </footer>
     </div>
   );
 }
